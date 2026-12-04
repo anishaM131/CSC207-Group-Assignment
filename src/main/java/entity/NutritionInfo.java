@@ -1,6 +1,6 @@
 package entity;
 /**
- * A entity that represents the nutritional information
+ * An entity that represents the nutritional information
  */
 
 public class NutritionInfo {
@@ -38,6 +38,19 @@ public class NutritionInfo {
         this.protein + other.protein,
         this.carbs + other.carbs,
         this.fat + other.fat
+    );
+  }
+
+  /**
+   * Returns a new NutritionInfo object scaled by a given factor
+   * @param factor of the scale
+   */
+  public NutritionInfo scale(double factor) {
+    return new NutritionInfo(
+            this.calories * factor,
+            this.protein * factor,
+            this.carbs * factor,
+            this.fat * factor
     );
   }
 }
