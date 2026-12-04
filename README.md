@@ -24,7 +24,7 @@ Main Flow:
 6. Application validates and saves the recipe to the user's saved recipes.
 
 
-Use Case 2 – Track Daily Nutrition; User logs a meal and views their accumulated daily nutritional intake.\
+Use Case 2 – Track Daily Meals; User logs a meal and views their accumulated daily nutritional intake.\
 User Story – Track nutrition over time in order to monitor progress and maintain consistency
 
 Main Flow:
