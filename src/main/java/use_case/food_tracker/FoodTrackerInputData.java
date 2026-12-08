@@ -2,7 +2,6 @@ package use_case.food_tracker;
 
 import entity.MealType;
 import entity.NutritionInfo;
-
 import java.time.LocalDate;
 
 /** Stores the information required to log a food item. */

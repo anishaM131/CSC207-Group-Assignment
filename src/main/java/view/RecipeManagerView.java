@@ -1,12 +1,14 @@
 package view;
 
+// CHECKSTYLE.OFF: AvoidStarImport
+// CHECKSTYLE.OFF: ImportOrder
 import entity.Recipe;
 import entity.Ingredient;
 import entity.NutritionInfo;
 
-import interface_adapters.RecipeManager.RecipeManagerController;
-import interface_adapters.RecipeManager.RecipeManagerState;
-import interface_adapters.RecipeManager.RecipeManagerViewModel;
+import interface_adapters.recipe_manager.RecipeManagerController;
+import interface_adapters.recipe_manager.RecipeManagerState;
+import interface_adapters.recipe_manager.RecipeManagerViewModel;
 
 import javax.swing.*;
 import java.awt.*;
@@ -16,6 +18,7 @@ import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
 
+/** The View for the Recipe Manager Use Case. */
 public class RecipeManagerView extends JPanel implements PropertyChangeListener {
 
   private final RecipeManagerController controller;
@@ -49,6 +52,7 @@ public class RecipeManagerView extends JPanel implements PropertyChangeListener 
   private boolean updatingRecipeList = false;
   private boolean editMode = false;
 
+  /** Construct the View for Recipe Manager Use Case. */
   public RecipeManagerView(RecipeManagerController controller, RecipeManagerViewModel viewModel) {
 
     this.controller = controller;

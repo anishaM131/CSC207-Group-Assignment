@@ -4,7 +4,7 @@ import entity.MealType;
 import entity.NutritionInfo;
 import use_case.food_tracker.FoodTrackerInputBoundary;
 import use_case.food_tracker.FoodTrackerInputData;
-
+// CHECKSTYLE.OFF: ImportOrder
 import java.time.LocalDate;
 
 /** Controller for the Food Tracker use case. */

@@ -13,7 +13,7 @@ public class StandardHealthWarningStrategy implements GoalWarningStrategy {
   @Override
   public String evaluateWarning(NutritionGoals goals) {
     if (goals.getTargetCalories() >= 0 && goals.getTargetCalories() < MIN_SAFE_CALORIES) {
-      return "Warning: Daily calorie target is below 1,200 kcal. Ensure your targets meet basic nutritional needs.";
+      return "Warning: Daily calorie target is below 1,200 kcal.";
     }
     if (goals.getTargetProtein() >= 0 && goals.getTargetProtein() < MIN_SAFE_PROTEIN) {
       return "Warning: Daily protein target is below 30g.";

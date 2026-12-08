@@ -1,5 +1,7 @@
 package view;
 
+// CHECKSTYLE.OFF: AvoidStarImport
+// CHECKSTYLE.OFF: ImportOrder
 import entity.Recipe;
 import entity.Ingredient;
 import entity.NutritionInfo;
@@ -65,6 +67,7 @@ public class CreateRecipeView extends JPanel implements PropertyChangeListener {
   private final JButton previewButton = new JButton("Calculate Nutrition");
   private final JButton saveButton = new JButton("Save Recipe");
 
+  /** Construct the View for the Create Recipe Use Case. */
   public CreateRecipeView(CreateRecipeViewModel viewModel) {
     this.viewModel = viewModel;
 

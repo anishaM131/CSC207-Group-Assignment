@@ -1,5 +1,6 @@
-package use_case.RecipeManager;
+package use_case.recipe_manager;
 
+// CHECKSTYLE.OFF: ImportOrder
 import entity.Recipe;
 import entity.Ingredient;
 

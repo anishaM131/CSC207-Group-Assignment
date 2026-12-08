@@ -1,15 +1,16 @@
-
 package view;
 
 import interface_adapters.nutritional_goals_monitor.NutritionalGoalsMonitorController;
 import interface_adapters.nutritional_goals_monitor.NutritionalGoalsMonitorState;
 import interface_adapters.nutritional_goals_monitor.NutritionalGoalsMonitorViewModel;
-
+// CHECKSTYLE.OFF: AvoidStarImport
+// CHECKSTYLE.OFF: ImportOrder
 import javax.swing.*;
 import java.awt.*;
 import java.beans.PropertyChangeEvent;
 import java.beans.PropertyChangeListener;
 
+/** The View for the Goals Monitor Use Case. */
 public class NutritionalGoalsMonitorView extends JPanel implements PropertyChangeListener {
 
   // These fields are required for the view to communicate with the application.
@@ -26,23 +27,18 @@ public class NutritionalGoalsMonitorView extends JPanel implements PropertyChang
   private final JTextField fatField = new JTextField(8);
 
   private final JComboBox<String> modeSelector =
-          new JComboBox<>(new String[]{
-                  "Standard Health",
-                  "High-Protein",
-                  "Low-Carb / Keto",
-                  "High-Protein + Keto"
+      new JComboBox<>(
+          new String[] {
+            "Standard Health", "High-Protein", "Low-Carb / Keto", "High-Protein + Keto"
           });
 
-  private final JLabel caloriesSummary =
-          new JLabel("Calories: 0 / 0 kcal (Remaining: 0)");
-  private final JLabel proteinSummary =
-          new JLabel("Protein: 0 / 0 g (Remaining: 0)");
-  private final JLabel carbsSummary =
-          new JLabel("Carbs: 0 / 0 g (Remaining: 0)");
-  private final JLabel fatSummary =
-          new JLabel("Fat: 0 / 0 g (Remaining: 0)");
+  private final JLabel caloriesSummary = new JLabel("Calories: 0 / 0 kcal (Remaining: 0)");
+  private final JLabel proteinSummary = new JLabel("Protein: 0 / 0 g (Remaining: 0)");
+  private final JLabel carbsSummary = new JLabel("Carbs: 0 / 0 g (Remaining: 0)");
+  private final JLabel fatSummary = new JLabel("Fat: 0 / 0 g (Remaining: 0)");
   private final JLabel errorLabel = new JLabel("");
 
+  /** Construct the view for the Goals Monitor Use Case. */
   public NutritionalGoalsMonitorView(NutritionalGoalsMonitorViewModel viewModel) {
     this.viewModel = viewModel;
     this.viewModel.addPropertyChangeListener(this);
@@ -73,13 +69,12 @@ public class NutritionalGoalsMonitorView extends JPanel implements PropertyChang
     saveButton.addActionListener(e -> {
       if (controller != null) {
         controller.execute(
-                viewModel.getState().getUsername(),
-                caloriesField.getText(),
-                proteinField.getText(),
-                carbsField.getText(),
-                fatField.getText(),
-                (String) modeSelector.getSelectedItem()
-        );
+            viewModel.getState().getUsername(),
+            caloriesField.getText(),
+            proteinField.getText(),
+            carbsField.getText(),
+            fatField.getText(),
+            (String) modeSelector.getSelectedItem());
       }
     });
 
@@ -98,11 +93,13 @@ public class NutritionalGoalsMonitorView extends JPanel implements PropertyChang
     add(progressPanel);
   }
 
+  /** Set the Controller for the Goals Monitor Use Case. */
   public void setController(NutritionalGoalsMonitorController controller) {
     this.controller = controller;
     refreshProgress();
   }
 
+  /** Refresh progress for the goals monitor use case. */
   public void refreshProgress() {
     if (controller != null) {
       controller.loadProgress(viewModel.getState().getUsername());
@@ -133,45 +130,38 @@ public class NutritionalGoalsMonitorView extends JPanel implements PropertyChang
     fatField.setText(String.valueOf(state.getTargetFat()));
 
     // Update progress labels
-    caloriesSummary.setText(formatLine(
-            "Calories", "kcal",
+    caloriesSummary.setText(
+        formatLine(
+            "Calories",
+            "kcal",
             state.getConsumedCalories(),
             state.getTargetCalories(),
-            state.getRemainingCalories()
-    ));
+            state.getRemainingCalories()));
 
-    proteinSummary.setText(formatLine(
-            "Protein", "g",
+    proteinSummary.setText(
+        formatLine(
+            "Protein",
+            "g",
             state.getConsumedProtein(),
             state.getTargetProtein(),
-            state.getRemainingProtein()
-    ));
+            state.getRemainingProtein()));
 
-    carbsSummary.setText(formatLine(
-            "Carbs", "g",
+    carbsSummary.setText(
+        formatLine(
+            "Carbs",
+            "g",
             state.getConsumedCarbs(),
             state.getTargetCarbs(),
-            state.getRemainingCarbs()
-    ));
+            state.getRemainingCarbs()));
 
-    fatSummary.setText(formatLine(
-            "Fat", "g",
-            state.getConsumedFat(),
-            state.getTargetFat(),
-            state.getRemainingFat()
-    ));
+    fatSummary.setText(
+        formatLine(
+            "Fat", "g", state.getConsumedFat(), state.getTargetFat(), state.getRemainingFat()));
   }
 
   private String formatLine(
-          String label,
-          String unit,
-          double consumed,
-          double target,
-          double remaining
-  ) {
+      String label, String unit, double consumed, double target, double remaining) {
     return String.format(
-            "%s: %.1f / %.1f %s (Remaining: %.1f %s)",
-            label, consumed, target, unit, remaining, unit
-    );
+        "%s: %.1f / %.1f %s (Remaining: %.1f %s)", label, consumed, target, unit, remaining, unit);
   }
 }

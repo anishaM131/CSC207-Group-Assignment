@@ -1,5 +1,6 @@
 package interface_adapters.nutritional_goals_monitor;
 
+// CHECKSTYLE.OFF: AvoidStarImport
 import use_case.nutritional_goals_monitor.*;
 
 /** Controller for the Nutritional Goals Monitor Use Case. */

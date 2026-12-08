@@ -1,7 +1,7 @@
 package data_access;
 
 import entity.Recipe;
-import use_case.RecipeManager.RecipeManagerDataAccessInterface;
+import use_case.recipe_manager.RecipeManagerDataAccessInterface;
 import use_case.create_recipe.RecipeDataAccessInterface;
 
 /** Lets the Create Recipe use case save into the shared recipe store. */

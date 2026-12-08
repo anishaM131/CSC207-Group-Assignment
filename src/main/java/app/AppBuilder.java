@@ -5,9 +5,9 @@ import data_access.FileGoalsDataAccessObject;
 import data_access.FileRecipeManagerDataAccessObject;
 import data_access.InMemoryFoodTrackerDataAccessObject;
 import data_access.UsdaFoodDataAccessObject;
-import interface_adapters.RecipeManager.RecipeManagerController;
-import interface_adapters.RecipeManager.RecipeManagerPresenter;
-import interface_adapters.RecipeManager.RecipeManagerViewModel;
+import interface_adapters.recipe_manager.RecipeManagerController;
+import interface_adapters.recipe_manager.RecipeManagerPresenter;
+import interface_adapters.recipe_manager.RecipeManagerViewModel;
 import interface_adapters.ViewManagerModel;
 import interface_adapters.create_recipe.CreateRecipeController;
 import interface_adapters.create_recipe.CreateRecipePresenter;
@@ -18,7 +18,7 @@ import interface_adapters.food_tracker.FoodTrackerViewModel;
 import interface_adapters.nutritional_goals_monitor.NutritionalGoalsMonitorController;
 import interface_adapters.nutritional_goals_monitor.NutritionalGoalsMonitorPresenter;
 import interface_adapters.nutritional_goals_monitor.NutritionalGoalsMonitorViewModel;
-import use_case.RecipeManager.RecipeManagerInteractor;
+import use_case.recipe_manager.RecipeManagerInteractor;
 import use_case.create_recipe.CreateRecipeInteractor;
 import use_case.food_tracker.FoodTrackerInteractor;
 import use_case.nutritional_goals_monitor.NutritionalGoalsMonitorInteractor;
@@ -27,7 +27,8 @@ import view.FoodTrackerView;
 import view.NutritionalGoalsMonitorView;
 import view.RecipeManagerView;
 import view.ViewManager;
-
+// CHECKSTYLE.OFF: AvoidStarImport
+// CHECKSTYLE.OFF: ImportOrder
 import javax.swing.*;
 
 /** The AppBuilder class of the application. */

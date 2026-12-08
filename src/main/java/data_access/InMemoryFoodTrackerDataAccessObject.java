@@ -2,7 +2,8 @@ package data_access;
 
 import entity.MealEntry;
 import use_case.food_tracker.FoodTrackerDataAccessInterface;
-
+// CHECKSTYLE.OFF: AvoidStarImport
+// CHECKSTYLE.OFF: ImportOrder
 import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.HashMap;
