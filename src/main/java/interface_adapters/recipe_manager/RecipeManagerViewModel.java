@@ -1,6 +1,4 @@
-package interface_adapters.RecipeManager;
-
-import interface_adapters.RecipeManager.RecipeManagerState;
+package interface_adapters.recipe_manager;
 
 import java.beans.PropertyChangeListener;
 import java.beans.PropertyChangeSupport;
@@ -21,6 +19,7 @@ public class RecipeManagerViewModel {
     return state;
   }
 
+  /** Set the state for recipe manager use case. */
   public void setState(RecipeManagerState newState) {
     RecipeManagerState oldState = this.state;
     this.state = newState;

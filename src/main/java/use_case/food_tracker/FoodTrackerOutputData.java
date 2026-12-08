@@ -2,7 +2,6 @@ package use_case.food_tracker;
 
 import entity.MealEntry;
 import entity.NutritionInfo;
-
 import java.util.List;
 
 /** Stores the information returned by the Food Tracker use case. */

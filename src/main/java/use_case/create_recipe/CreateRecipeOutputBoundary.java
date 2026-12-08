@@ -7,8 +7,10 @@ import java.util.List;
 /** The Output Boundary for the Create Recipe use case. */
 public interface CreateRecipeOutputBoundary {
 
+  /** Prepares the success view of create recipe use case. */
   void prepareSuccessView(CreateRecipeOutputData outputData);
 
+  /** Prepares the fail view of create recipe use case. */
   void prepareFailView(String errorMessage);
 
   /**

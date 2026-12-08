@@ -1,7 +1,6 @@
 package interface_adapters.food_tracker;
 
 import entity.MealEntry;
-
 import java.time.LocalDate;
 import java.time.ZoneId;
 import java.util.ArrayList;

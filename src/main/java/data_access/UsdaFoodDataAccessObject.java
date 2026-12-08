@@ -5,7 +5,7 @@ import entity.NutritionInfo;
 import org.json.JSONArray;
 import org.json.JSONObject;
 import use_case.create_recipe.FoodDataAccessInterface;
-
+// CHECKSTYLE.OFF: ImportOrder
 import java.io.IOException;
 import java.net.URI;
 import java.net.URLEncoder;

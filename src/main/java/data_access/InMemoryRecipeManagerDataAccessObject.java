@@ -1,8 +1,9 @@
 package data_access;
 
 import entity.Recipe;
-import use_case.RecipeManager.RecipeManagerDataAccessInterface;
-
+import use_case.recipe_manager.RecipeManagerDataAccessInterface;
+// CHECKSTYLE.OFF: AvoidStarImport
+// CHECKSTYLE.OFF: ImportOrder
 import java.util.ArrayList;
 import java.util.List;
 

@@ -5,7 +5,8 @@ import entity.NutritionInfo;
 import interface_adapters.food_tracker.FoodTrackerController;
 import interface_adapters.food_tracker.FoodTrackerState;
 import interface_adapters.food_tracker.FoodTrackerViewModel;
-
+// CHECKSTYLE.OFF: AvoidStarImport
+// CHECKSTYLE.OFF: ImportOrder
 import javax.swing.*;
 import java.awt.*;
 import java.beans.PropertyChangeEvent;

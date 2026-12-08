@@ -1,7 +1,6 @@
 package use_case.food_tracker;
 
 import entity.MealEntry;
-
 import java.time.LocalDate;
 import java.util.List;
 

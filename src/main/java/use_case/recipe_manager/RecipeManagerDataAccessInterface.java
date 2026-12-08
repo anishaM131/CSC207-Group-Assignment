@@ -1,4 +1,4 @@
-package use_case.RecipeManager;
+package use_case.recipe_manager;
 
 import entity.Recipe;
 import java.util.List;

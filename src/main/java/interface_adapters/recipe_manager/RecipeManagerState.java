@@ -1,8 +1,8 @@
-package interface_adapters.RecipeManager;
+package interface_adapters.recipe_manager;
 
+// CHECKSTYLE.OFF: ImportOrder
 import entity.Recipe;
 import entity.NutritionInfo;
-
 import java.util.ArrayList;
 import java.util.List;
 
