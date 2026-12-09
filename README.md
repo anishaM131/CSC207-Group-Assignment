@@ -79,7 +79,7 @@ Represents the user's daily nutritional targets.
 Entity 8 – MealEntry
 Represents an individual food entry recorded in the log.
 
-Entity 9 — MealType
+Entity 9 – MealType
 Identifies the meal category, such as breakfast, lunch, dinner, or snack.
 
 ##API Usage
